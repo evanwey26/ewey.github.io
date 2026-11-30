@@ -25,19 +25,19 @@ window.PORTFOLIO = {
     {
       "title": "Undergraduate Research Assistant",
       "organization": "MSMOMS Lab · University of South Carolina",
-      "dates": "Feb 2025–present",
-      "writing": []
+      "dates": "February 2025 – May 2027",
+      "writing": [""]
     },
     {
       "title": "Project Coordinator",
       "organization": "SAMPE · University of South Carolina Chapter",
-      "dates": "Aug 2025–present",
-      "writing": []
+      "dates": "August 2025 – May 2027",
+      "writing": ["As the project coordinator for the University of South Carolina SAMPE Chapter, I lead development of all composite design competition for our chapter. In 2026, we entered the carbon fiber I-Beam competition, with 1 top 10 finish, and the composite pickleball paddle design competition. In 2027, we plan to enter every bridge competition and the pickleball paddle design competition. I lead material procurement, finite element modelling and verification, and layup and manufacturing coordination. I have also led may educational sessions in finite element modelling, composite part manufacturing, and material testing for more than 30 students, as well as organized industry tour with multiple companies in the process and materials engineering field. Our efforts led to our chapter being recognized as the 2026 SAMPE Student Chapter of the Year."]
     },
     {
       "title": "Teaching Assistant / Grader",
       "organization": "University of South Carolina",
-      "dates": "Aug 2025 - December 2026",
+      "dates": "August 2025 - December 2026",
       "writing": ["I was a grader for Statics (EMCH200) and Solid Mechanics (EMCH260) for 2 years. My main roles were grading quizzes and midterm exams, and I also would speak with students about solutions to assessments and general tips for success in engineering courses."]
     }
   ],
