@@ -163,8 +163,8 @@ window.PORTFOLIO = {
 },
     {
       "id": "sampe",
-      "title": "SAMPE composite competitions",
-      "category": "Manufacturing",
+      "title": "SAMPE student competitions",
+      "category": "Composite Manufacturing and Modeling",
       "dates": "Aug 2025–present",
       "tools": [
         "Composite layup",
@@ -261,29 +261,99 @@ window.PORTFOLIO = {
       "figures": [],
       "links": []
     },
+{
+  "id": "winglets",
+  "title": "Winglet Design Optimization for a Small UAV",
+  "category": "Aerodynamic Design and CFD",
+  "dates": "Oct–Dec 2025",
+  "tools": [
+    "Creo Parametric",
+    "ANSYS Fluent",
+    "Computational Fluid Dynamics",
+    "Spalart–Allmaras Turbulence Model",
+    "Q-Criterion Visualization"
+  ],
+  "visible": true,
+  "featured": false,
+  "includeInPDF": false,
+  "role": "Team lead; winglet geometry development and aerodynamic analysis",
+  "summary": [
+    "Investigated how winglet height and cant angle influence the aerodynamic performance of a small UAV wing. Five winglet configurations were modeled in Creo Parametric and evaluated against a baseline NACA 0012 wing using computational fluid dynamics in ANSYS Fluent.",
+    "Selected a 0.12 m winglet with a 45° cant angle as the strongest overall configuration among the designs tested. It achieved a lift-to-drag ratio of 14.86 and a 4.99% reduction in computed drag coefficient relative to the baseline at the specified operating condition."
+  ],
+  "problem": [
+    "Wingtip vortices contribute to the aerodynamic losses of finite wings. Winglets can improve performance, but their added surface area and orientation introduce competing effects on lift and drag. The project investigated which combination of winglet height and cant angle provided the most favorable aerodynamic tradeoff within a prescribed design space.",
+    "The baseline wing used a NACA 0012 airfoil with a 0.20 m chord, 1.20 m span, and aspect ratio of 6. Five winglet configurations explored heights of 0.06, 0.09, and 0.12 m and cant angles of 45°, 60°, and 75°. Sweep, toe angle, and blend radius were held at 30°, 0°, and 10% of chord, respectively."
+  ],
+  "contribution": [
+    "As team lead, I coordinated the project and developed the winglet geometry in Creo Parametric. I contributed to the CFD analysis and interpretation of lift, drag, and flow-field results.",
+    "Working with Bernard Diego Green and Hugo Luck, I helped compare the candidate configurations, assess their aerodynamic tradeoffs, and document the methodology and design recommendation in the final report."
+  ],
+  "method": [
+    "Imported a NACA 0012 airfoil profile into Creo Parametric and constructed a half-span baseline wing for a symmetry-based simulation. Created five winglet variants by sweeping the airfoil section along paths defining the selected heights and cant angles, then exported the geometries as STEP files.",
+    "Built a half-cylindrical computational wind-tunnel domain around each configuration. Rotated the wing to a 6° angle of attack and subtracted its volume from the enclosure to define the fluid region.",
+    "Generated meshes with a global maximum element size of 0.10 m and additional refinement near the leading edge. The baseline mesh contained approximately 470,284 elements; winglet cases required additional elements because of their geometric complexity.",
+    "Applied a symmetry condition at the wing-root plane, a velocity inlet of 14.7 m/s, a downstream pressure outlet, and no-slip conditions on the wing and outer tunnel walls. Specified air density as 1.225 kg/m³ and dynamic viscosity as 1.7894 × 10⁻⁵ kg/(m·s).",
+    "Used the Spalart–Allmaras turbulence model and monitored lift and drag coefficients over 100 solver iterations for each case. Compared configurations using lift coefficient, drag coefficient, lift-to-drag ratio, and percentage drag reduction relative to the baseline.",
+    "Used Q-criterion flow visualizations to compare vortical structures for the baseline and selected winglet configurations. Considered the resulting flow patterns alongside the force-coefficient comparisons when interpreting performance."
+  ],
+  "results": [
+    "The 0.12 m winglets produced the largest reductions in computed drag coefficient: 4.99% for the 45° cant configuration and 5.07% for the 75° cant configuration.",
+    "The 0.09 m winglet with a 60° cant angle achieved a smaller drag reduction of 1.62%. The 0.06 m winglet with a 75° cant angle increased drag relative to the baseline, demonstrating that adding a winglet did not guarantee a drag benefit.",
+    "The 45° cant, 0.12 m winglet achieved the highest lift-to-drag ratio of the five candidates at 14.86. It was selected over the 75° cant, 0.12 m design because its overall aerodynamic efficiency was higher despite its slightly smaller drag reduction.",
+    "All five winglet configurations increased lift-to-drag ratio relative to the baseline under the simulated conditions. Within the tested design space, the taller winglets provided the strongest drag reductions, while the selected shallower-cant design provided the best combined lift and drag performance."
+  ],
+  "limitations": [
+    "The recommendation applies to five discrete candidate geometries at a single angle of attack and freestream velocity. It does not establish a global optimum or demonstrate performance across the UAV's flight envelope.",
+    "The report documents coefficient histories over 100 iterations but does not include a formal mesh-independence study, detailed residual-based convergence assessment, or experimental validation. The reported improvements should therefore be interpreted as comparative CFD predictions.",
+    "The comparisons were performed at a fixed angle of attack rather than matched lift. The reported drag reductions describe changes in the computed drag coefficient and do not isolate induced drag from other drag contributions.",
+    "The computational enclosure used no-slip outer walls, so sensitivity to tunnel-wall placement and confinement remains a consideration.",
+    "Structural loading, wing-root bending moment, added mass, manufacturing complexity, and aeroelastic effects were outside the reported aerodynamic comparison. These factors could influence the preferred design for a flight-ready aircraft."
+  ],
+  "nextSteps": [
+    "Proposed follow-up work includes mesh refinement, a longer convergence assessment, and sensitivity checks for domain size and outer-boundary treatment.",
+    "Evaluate the leading candidates over multiple angles of attack and airspeeds, including matched-lift comparisons, to determine whether the observed efficiency benefits persist across operating conditions.",
+    "Expand the geometry study around the selected configuration and investigate sweep, toe angle, and blend radius rather than keeping them fixed.",
+    "Compare aerodynamic benefits with added mass, structural loads, and manufacturing requirements, then validate the leading design through physical testing."
+  ],
+  "figures": [
     {
-      "id": "winglets",
-      "title": "UAV winglet aerodynamics",
-      "category": "Aircraft design",
-      "dates": "Oct–Dec 2025",
-      "tools": [
-        "Creo",
-        "ANSYS Fluent"
-      ],
-      "visible": true,
-      "featured": false,
-      "includeInPDF": false,
-      "role": "",
-      "summary": [],
-      "problem": [],
-      "contribution": [],
-      "method": [],
-      "results": [],
-      "limitations": [],
-      "nextSteps": [],
-      "figures": [],
-      "links": []
+      "image": "assets/images/winglet-geometry.png",
+      "alt": "Winglet geometry investigated in parametric design.",
+      "caption": [
+        "Creo Parametric geometry shown in the report's Methodology section."
+      ]
+    },
+    {
+      "image": "assets/images/winglet-drag-reduction.png",
+      "alt": "Drag reduction relative to the baseline for the tested winglet configurations.",
+      "caption": [
+        "Drag-reduction comparison from Results Section B. The 0.12 m winglets achieved reductions of 4.99% at 45° cant and 5.07% at 75° cant."
+      ]
+    },
+    {
+      "image": "assets/images/winglet-lift-to-drag.png",
+      "alt": "Lift-to-drag ratios for the baseline and tested winglet configurations.",
+      "caption": [
+        "Lift-to-drag comparison from Results Section C. The 45° cant, 0.12 m winglet achieved the highest ratio at 14.86."
+      ]
+    },
+    {
+      "image": "assets/images/winglet-q-criterion.png",
+      "alt": "Q-criterion comparison showing the baseline, 45CA12H, and 75CA06H configurations from left to right.",
+      "caption": [
+        "Q-criterion visualization from Results Section D. From left to right: baseline wing, 45° cant with 0.12 m height, and 75° cant with 0.06 m height."
+      ]
     }
+]
+  ],
+  "links": [
+    {
+      "label": "Final winglet design report (PDF)",
+      "url": "assets/documents/winglet-design.pdf"
+    }
+  ]
+},
   ],
   "insights": [
     {
