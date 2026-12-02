@@ -424,6 +424,96 @@ window.PORTFOLIO = {
     }
   ]
 },
+{
+  "id": "smith-machine-cad",
+  "title": "Smith Machine CAD Assembly and Static Analysis",
+  "category": "Mechanical Design and Structural Analysis",
+  "dates": "Spring 2024",
+  "tools": [
+    "Creo Parametric",
+    "Parametric CAD",
+    "Assembly Constraints",
+    "Static Structural Analysis",
+    "Engineering Drawings"
+  ],
+  "visible": true,
+  "featured": false,
+  "includeInPDF": false,
+  "role": "Team lead; full CAD assembly, half of the static analysis, and presentation development",
+  "summary": [
+    "Led an Introduction to CAD final project modeling a Smith machine in Creo Parametric. The project combined component modeling, mechanical assembly, motion demonstrations, engineering drawings, and component-level static analysis.",
+    "I created the full CAD assembly, completed half of the static analysis, and helped develop the final presentation. The completed model demonstrated guided bar movement and rotating locking clips while supporting an introductory evaluation of structural response."
+  ],
+  "problem": [
+    "A Smith machine guides a weightlifting bar along two rails and uses rotating clips to engage support pins at different heights. Representing this mechanism required compatible component geometry and assembly constraints that preserved the intended movement.",
+    "The project required combining the frame, bar, and locking components into a functional CAD assembly, demonstrating their motion, and examining stresses and displacements under selected loading conditions."
+  ],
+  "contribution": [
+    "As team lead, I coordinated the team's work and created the full Smith machine CAD assembly in Creo Parametric. I brought the component models together and established the relationships needed to represent the assembled mechanism.",
+    "I completed half of the project's static analysis and helped prepare the final presentation, which documented component creation, assembly constraints, motion demonstrations, and structural-analysis results."
+  ],
+  "method": [
+    "Developed component geometry using sketch-based features, extrusions, rounds, and patterns. The presentation documented the construction of the bar, supporting frame, and locking clips, together with their engineering drawing views.",
+    "Matched the clip's inner rounded surface to the frame's support-pin radius to represent the locking interface.",
+    "Created the complete assembly using cylinder constraints for the bar and pin constraints for the clips. Prepared assembled and exploded views to communicate the component arrangement.",
+    "Demonstrated bar movement and clip rotation to show how the assembly constraints represented the machine's intended operation.",
+    "Performed static analyses separately for the bar, frame, and clip components using assigned loads and constraints. Reviewed stress and displacement visualizations to examine the response of each modeled part.",
+    "Resolved incomplete-constraint issues encountered during simulation setup so that the component analyses could run."
+  ],
+  "results": [
+    "Completed a full CAD assembly representing the Smith machine's frame, guided bar, and rotating locking clips.",
+    "Produced assembled and exploded views, component drawing views, and motion demonstrations showing bar movement and clip rotation.",
+    "Generated component-level structural results, including bar von Mises stress, frame displacement, and principal-stress visualizations.",
+    "Completed the project presentation documenting the modeling sequence, assembly behavior, analysis setup, and challenges encountered during simulation."
+  ],
+  "limitations": [
+    "The static analyses treated components separately rather than evaluating load transfer through a complete assembly with interacting contacts.",
+    "Results depend on the selected loads, material assignments, and constraints. They do not establish a verified load rating or demonstrate the safety of a manufactured machine.",
+    "The presentation does not document a mesh-convergence study, physical validation, or a systematic factor-of-safety assessment.",
+    "The motion demonstrations illustrate the modeled mechanism but do not establish performance under dynamic lifting, impact, fatigue, or wear."
+  ],
+  "nextSteps": [
+    "Proposed improvements include analyzing the complete assembly with contact interactions and load transfer between the bar, locking clips, support pins, and frame.",
+    "Document loading assumptions and material properties more fully, refine the mesh around critical features, and compare selected simulation results with hand calculations.",
+    "Evaluate additional loading positions and asymmetric loads, then assess yielding, deflection, fatigue, and stability against defined design requirements."
+  ],
+  "figures": [
+    {
+      "image": "assets/images/smith-machine-assembly.jpg",
+      "alt": "Complete Smith machine CAD assembly showing the supporting frame, guide rails, bar, and locking components.",
+      "caption": [
+        "Full Smith machine assembly created in Creo Parametric. Image from presentation slide 9."
+      ]
+    },
+    {
+      "image": "assets/images/smith-machine-exploded.png",
+      "alt": "Exploded Smith machine CAD view with the bar and locking components separated from the supporting frame.",
+      "caption": [
+        "Exploded view showing the relationship between the frame, bar, and locking components. Image from presentation slide 9."
+      ]
+    },
+    {
+      "image": "assets/images/smith-machine-bar-analysis.jpg",
+      "alt": "Bar-component static-analysis results showing von Mises stress contours and principal-stress vectors.",
+      "caption": [
+        "Bar-component structural results under the assigned loading and constraints. Image from presentation slide 13."
+      ]
+    },
+    {
+      "image": "assets/images/smith-machine-frame-analysis.jpg",
+      "alt": "Smith machine frame static-analysis results showing displacement magnitude and principal-stress vectors.",
+      "caption": [
+        "Frame displacement and principal-stress results from the component-level analysis. Image from presentation slide 15."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Final CAD project presentation (PDF)",
+      "url": "assets/documents/smith-machine-presentation.pdf"
+    }
+  ]
+}
   ],
   "insights": [
     {
