@@ -466,17 +466,6 @@ window.PORTFOLIO = {
     "Generated component-level structural results, including bar von Mises stress, frame displacement, and principal-stress visualizations.",
     "Completed the project presentation documenting the modeling sequence, assembly behavior, analysis setup, and challenges encountered during simulation."
   ],
-  "limitations": [
-    "The static analyses treated components separately rather than evaluating load transfer through a complete assembly with interacting contacts.",
-    "Results depend on the selected loads, material assignments, and constraints. They do not establish a verified load rating or demonstrate the safety of a manufactured machine.",
-    "The presentation does not document a mesh-convergence study, physical validation, or a systematic factor-of-safety assessment.",
-    "The motion demonstrations illustrate the modeled mechanism but do not establish performance under dynamic lifting, impact, fatigue, or wear."
-  ],
-  "nextSteps": [
-    "Proposed improvements include analyzing the complete assembly with contact interactions and load transfer between the bar, locking clips, support pins, and frame.",
-    "Document loading assumptions and material properties more fully, refine the mesh around critical features, and compare selected simulation results with hand calculations.",
-    "Evaluate additional loading positions and asymmetric loads, then assess yielding, deflection, fatigue, and stability against defined design requirements."
-  ],
   "figures": [
     {
       "image": "assets/images/smith-machine-assembly.jpg",
