@@ -212,31 +212,102 @@ window.PORTFOLIO = {
       "links": []
     },
     {
-      "id": "swarm",
-      "title": "S.W.A.R.M. autonomous UAV framework",
-      "category": "Software",
-      "dates": "Oct 2026",
-      "tools": [
-        "Python",
-        "PyBullet",
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "visible": true,
-      "featured": false,
-      "includeInPDF": false,
-      "role": "",
-      "summary": [],
-      "problem": [],
-      "contribution": [],
-      "method": [],
-      "results": [],
-      "limitations": [],
-      "nextSteps": [],
-      "figures": [],
-      "links": []
+  "id": "swarm",
+  "title": "S.W.A.R.M. Autonomous Drone Delivery — Palmetto Hacks Winner",
+  "category": "Autonomous Systems and Software",
+  "dates": "Oct 2026",
+  "tools": [
+    "Python",
+    "PyBullet",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Autodesk Fusion 360",
+    "OpenStreetMap"
+  ],
+  "visible": true,
+  "featured": true,
+  "includeInPDF": true,
+  "role": "Consumer-facing web application development and initial business planning",
+  "contribution": [
+    "I developed the consumer-facing web application using HTML, CSS, and JavaScript. The interface displayed simulated drone geolocation on a Columbia-based map and an estimated delivery countdown, giving users a visual way to follow delivery progress.",
+    "I also developed the initial business plan, outlining the target customers, delivery-service concept, and proposed revenue structure. This connected the team's technical demonstrations to a potential commercial application."
+  ],
+  "summary": [
+    "Won first overall at USC's Palmetto Hacks competition with S.W.A.R.M. — Smart Warehouse-to-site Aerial Response Mobility. Our team developed a drone-delivery concept supported by a browser-based delivery demonstration, a Python flight simulator, and a conceptual aircraft design.",
+    "The project connected customer-facing delivery tracking with engineering simulations of waypoint navigation, obstacle avoidance, and environmental disturbances. The presentation also outlined a future flight-control architecture using ArduCopter, MAVLink, and a Pixhawk 6C flight controller."
+  ],
+  "problem": [
+    "Urgent delivery of a single small package can require substantial driver time, vehicle capacity, and dispatch effort. Our concept explored how aerial delivery could serve qualifying short-notice orders while giving fulfillment staff and recipients visibility into mission progress.",
+    "The technical challenge was to demonstrate both the delivery service and the aircraft behavior behind it. This required a clear tracking interface, a way to investigate flight behavior before physical deployment, and a proposed connection between mission-management software and flight-control hardware."
+  ],
+  "contribution": [
+    "I contributed to the Python simulation and weather-aware obstacle-detection work, helping represent autonomous UAV behavior in a three-dimensional PyBullet environment. I also contributed to the web interface for visualizing simulated UAV location and delivery status.",
+    "Working with my teammates, I helped connect the engineering demonstrations to the broader delivery-service concept presented to the judges. The team combined software development, flight simulation, conceptual aircraft design, and a proposed operating model."
+  ],
+  "method": [
+    "Developed a browser-based delivery demonstration using HTML, CSS, and JavaScript. The interface used OpenStreetMap map data to display simulated UAV movement around Columbia, South Carolina, with delivery-status updates and an estimated delivery countdown.",
+    "Included a 30-second package-preparation delay and multiple delivery demonstrations to communicate the sequence from order preparation through simulated flight.",
+    "Developed a four-rotor flight simulator in Python using PyBullet. The simulator incorporated waypoint navigation, flight stabilization, and depth-camera obstacle avoidance.",
+    "Represented environmental disturbances including wind, turbulence, rain loading, and motor-response delay. The presentation described using historical weather information aligned with NOAA monthly averages to represent Columbia's climate.",
+    "Recorded simulation telemetry and supported MP4 output with diagnostic graphs for thrust, weather forces, and controller response. Compared visualizations under nominal and applied-weather conditions.",
+    "Presented a Fusion 360 aircraft concept showing the quadrotor layout and payload arrangement. Selected candidate propulsion, sensing, computing, and telemetry components to outline a potential hardware implementation.",
+    "Outlined a flight-control architecture in which Python mission-processing software would validate routes and exchange waypoint commands through MAVLink with ArduCopter flight software. Software-in-the-loop simulation was presented as a step toward eventual hardware integration."
+  ],
+  "results": [
+    "Competition outcome: earned first overall at USC's Palmetto Hacks competition.",
+    "Delivery-interface demonstration: presented simulated UAV movement, delivery timing, and package-preparation status on a Columbia-based map.",
+    "Flight-simulation capability: developed a framework for investigating waypoint navigation, stabilization, obstacle avoidance, and responses to modeled weather disturbances.",
+    "Engineering visualization: presented nominal and applied-weather flight views showing the aircraft, payload, thrust, weight, and environmental effects.",
+    "System concept: combined the software demonstrations with an aircraft CAD model, candidate hardware selection, and a proposed mission-to-flight-control architecture."
+  ],
+  "limitations": [
+    "The demonstrated delivery tracking used simulated movement. It should not be interpreted as live GPS tracking from a deployed aircraft.",
+    "Simulation behavior does not establish real-world flight performance. Physical flight testing, payload capability, endurance, and delivery reliability were not established by the supplied presentation.",
+    "The presentation does not provide quantitative benchmarks for obstacle-avoidance success, tracking error, disturbance rejection, or mission completion rate.",
+    "The PyBullet simulator, browser demonstration, and proposed ArduCopter architecture represent different parts of the project. Their inclusion does not establish a fully integrated, end-to-end autonomous flight system.",
+    "The aircraft design, component selection, and business model describe a proposed implementation. Their inclusion does not demonstrate completed hardware qualification or validated operating economics."
+  ],
+  "nextSteps": [
+    "Proposed follow-up work includes connecting the delivery interface to a shared telemetry source so that displayed position, mission state, and diagnostics reflect the same simulated aircraft.",
+    "Establish repeatable simulation scenarios and measure waypoint-tracking error, obstacle clearance, mission completion rate, and controller response under defined disturbances.",
+    "Evaluate the mission-management interface with ArduCopter software-in-the-loop before progressing to hardware integration.",
+    "Refine aircraft mass, propulsion, battery, and payload estimates, then compare predicted performance with controlled hardware measurements."
+  ],
+  "figures": [
+    {
+      "image": "assets/images/swarm-aircraft-concept.png",
+      "alt": "Conceptual quadrotor delivery aircraft with a centrally mounted package, landing gear, and onboard components.",
+      "caption": [
+        "Fusion 360 aircraft concept from presentation slide 6, showing the proposed quadrotor configuration and payload arrangement."
+      ]
     },
+    {
+      "image": "assets/images/swarm-nominal-flight.png",
+      "alt": "Nominal-condition drone simulation showing the aircraft, symbolic payload, wind indicators, thrust vector, and weight vector.",
+      "caption": [
+        "Nominal flight visualization from presentation slide 9. The view displays the simulated aircraft and the forces used to interpret its behavior."
+      ]
+    },
+    {
+      "image": "assets/images/swarm-weather-flight.png",
+      "alt": "Drone simulation under applied weather, showing an inclined aircraft, rain indicators, wind, thrust, and weight.",
+      "caption": [
+        "Applied-weather visualization from presentation slide 9, illustrating the simulated aircraft's attitude alongside environmental and force indicators."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Project repository on GitHub",
+      "url": "https://github.com/ethanpsmith/drone"
+    },
+    {
+      "label": "Final presentation (PDF)",
+      "url": "assets/documents/swarm-presentation.pdf"
+    }
+  ]
+},
     {
       "id": "telemetry",
       "title": "Real-time flight telemetry",
