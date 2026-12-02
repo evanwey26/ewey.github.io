@@ -61,7 +61,6 @@ window.PORTFOLIO = {
       ],
       "visible": true,
       "featured": true,
-      "includeInPDF": true,
       "role": "Research Assistant",
       "summary": [],
       "problem": [],
@@ -88,7 +87,6 @@ window.PORTFOLIO = {
   ],
   "visible": true,
   "featured": true,
-  "includeInPDF": true,
   "role": "Co-author and member of a two-person simulation team",
   "summary": [
     "Developed a simulation and machine-learning workflow with Zach Siwicki to characterize mixed-mode delamination in IM7/8552 carbon-fiber composites for the ASC-41 Student Simulation Challenge. The project combined finite element benchmarking, dimensionality reduction, surrogate modeling, and global inverse optimization.",
@@ -180,7 +178,6 @@ window.PORTFOLIO = {
       ],
       "visible": true,
       "featured": false,
-      "includeInPDF": false,
       "role": "",
       "summary": [],
       "problem": [],
@@ -205,7 +202,6 @@ window.PORTFOLIO = {
       ],
       "visible": true,
       "featured": false,
-      "includeInPDF": false,
       "role": "",
       "summary": [],
       "problem": [],
@@ -233,7 +229,6 @@ window.PORTFOLIO = {
   ],
   "visible": true,
   "featured": true,
-  "includeInPDF": true,
   "role": "Consumer-facing web application development and initial business planning",
   "contribution": [
     "I developed the consumer-facing web application using HTML, CSS, and JavaScript. The interface displayed simulated drone geolocation on a Columbia-based map and an estimated delivery countdown, giving users a visual way to follow delivery progress.",
@@ -326,7 +321,6 @@ window.PORTFOLIO = {
       ],
       "visible": true,
       "featured": false,
-      "includeInPDF": false,
       "role": "",
       "summary": [],
       "problem": [],
@@ -352,7 +346,6 @@ window.PORTFOLIO = {
   ],
   "visible": true,
   "featured": false,
-  "includeInPDF": false,
   "role": "Team lead; winglet geometry development and aerodynamic analysis",
   "summary": [
     "Investigated how winglet height and cant angle influence the aerodynamic performance of a small UAV wing. Five winglet configurations were modeled in Creo Parametric and evaluated against a baseline NACA 0012 wing using computational fluid dynamics in ANSYS Fluent.",
@@ -444,7 +437,6 @@ window.PORTFOLIO = {
   ],
   "visible": true,
   "featured": false,
-  "includeInPDF": false,
   "role": "Team lead; full CAD assembly, half of the static analysis, and presentation development",
   "summary": [
     "Led an Introduction to CAD final project modeling a Smith machine in Creo Parametric. The project combined component modeling, mechanical assembly, motion demonstrations, engineering drawings, and component-level static analysis.",
