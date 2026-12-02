@@ -345,7 +345,6 @@ window.PORTFOLIO = {
         "Q-criterion visualization from Results Section D. From left to right: baseline wing, 45° cant with 0.12 m height, and 75° cant with 0.06 m height."
       ]
     }
-]
   ],
   "links": [
     {
