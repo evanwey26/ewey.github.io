@@ -23,6 +23,12 @@ window.PORTFOLIO = {
   },
   "roles": [
     {
+      "title": "Mechanical Engineer Co-Op",
+      "organization": "Elite Tool and Design",
+      "dates": "January 2027 – May 2027",
+      "writing": ["Temp"]
+    },
+    {
       "title": "Undergraduate Research Assistant",
       "organization": "MSMOMS Lab · University of South Carolina",
       "dates": "February 2025 – May 2027",
