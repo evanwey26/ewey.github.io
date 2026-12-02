@@ -357,7 +357,7 @@ window.PORTFOLIO = {
     "The baseline wing used a NACA 0012 airfoil with a 0.20 m chord, 1.20 m span, and aspect ratio of 6. Five winglet configurations explored heights of 0.06, 0.09, and 0.12 m and cant angles of 45°, 60°, and 75°. Sweep, toe angle, and blend radius were held at 30°, 0°, and 10% of chord, respectively."
   ],
   "contribution": [
-    "As team lead, I coordinated the project and developed the winglet geometry in Creo Parametric. I contributed to the CFD analysis and interpretation of lift, drag, and flow-field results.",
+    "As team lead, I coordinated the project and developed the winglet geometry in Creo Parametric. I also performed all of the CFD analysis and interpretation of lift, drag, and flow-field results. Finally, I collaborated in writing a final report, which we received a 120/100 on for our final project.",
     "Working with Bernard Diego Green and Hugo Luck, I helped compare the candidate configurations, assess their aerodynamic tradeoffs, and document the methodology and design recommendation in the final report."
   ],
   "method": [
